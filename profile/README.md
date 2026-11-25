@@ -50,7 +50,7 @@ Most people pay a separate monthly bill for each AI job. Off Grid AI does them a
 - **Give your other apps free AI.** Desktop runs an OpenAI-compatible API on your machine with chat, vision, embeddings, transcription, speech and images, so your scripts and tools stop paying per token.
 - **Use the models you already run.** Connect to your Ollama or LM Studio server over your network.
 
-[iPhone](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) · [Android](https://play.google.com/store/apps/details?id=ai.offgridmobile) · [Mac, Windows and Linux](https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme) · Source: [OGAM](https://github.com/off-grid-ai/OGAM), [OGAD](https://github.com/off-grid-ai/OGAD)
+[iPhone](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) · [Android](https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme) · [Mac, Windows and Linux](https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme) · Source: [OGAM](https://github.com/off-grid-ai/OGAM), [OGAD](https://github.com/off-grid-ai/OGAD)
 
 ## Pro: it works for you
 
