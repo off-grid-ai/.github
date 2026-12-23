@@ -8,10 +8,7 @@ Hundreds of thousands of people have downloaded it, it hit #1 on Hacker News, an
 
 <br clear="left" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/supported-dark.svg">
-  <img src="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/supported-light.svg" alt="Available on Android, iOS, macOS, Windows, and Linux" width="460" height="28">
-</picture>
+<p><a href="https://play.google.com/store/apps/details?id=ai.offgridmobile"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/android-dark.svg"><img src="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/android-light.svg" alt="Android" width="104" height="28"></picture></a><a href="https://apps.apple.com/us/app/off-grid-local-ai/id6759299882"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/ios-dark.svg"><img src="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/ios-light.svg" alt="iOS" width="74" height="28"></picture></a><a href="https://github.com/off-grid-ai/OGAD/releases/latest/download/OffGrid-latest.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/macos-dark.svg"><img src="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/macos-light.svg" alt="macOS" width="92" height="28"></picture></a><a href="https://apps.microsoft.com/detail/9PHR75H25L94"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/windows-dark.svg"><img src="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/windows-light.svg" alt="Windows" width="110" height="28"></picture></a><a href="https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/linux-dark.svg"><img src="https://raw.githubusercontent.com/off-grid-ai/.github/main/profile/platforms/linux-light.svg" alt="Linux" width="80" height="28"></picture></a></p>
 
 [![OGAM stars](https://img.shields.io/github/stars/off-grid-ai/OGAM?style=flat&logo=github&label=OGAM&labelColor=000000&color=059669)](https://github.com/off-grid-ai/OGAM/stargazers)
 [![OGAD stars](https://img.shields.io/github/stars/off-grid-ai/OGAD?style=flat&logo=github&label=OGAD&labelColor=000000&color=059669)](https://github.com/off-grid-ai/OGAD/stargazers)
@@ -50,7 +47,7 @@ Most people pay a separate monthly bill for each AI job. Off Grid AI does them a
 - **Give your other apps free AI.** Desktop runs an OpenAI-compatible API on your machine with chat, vision, embeddings, transcription, speech and images, so your scripts and tools stop paying per token.
 - **Use the models you already run.** Connect to your Ollama or LM Studio server over your network.
 
-[iPhone](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) · [Android](https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme) · [Mac, Windows and Linux](https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme) · Source: [OGAM](https://github.com/off-grid-ai/OGAM), [OGAD](https://github.com/off-grid-ai/OGAD)
+[iPhone](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) · [Android](https://play.google.com/store/apps/details?id=ai.offgridmobile) · [Mac, Windows and Linux](https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme) · Source: [OGAM](https://github.com/off-grid-ai/OGAM), [OGAD](https://github.com/off-grid-ai/OGAD)
 
 ## Pro: it works for you
 
