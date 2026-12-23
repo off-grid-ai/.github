@@ -78,7 +78,7 @@ Pre-order now and get your key by January 2027. [Lock in launch pricing](https:/
 
 - **[Off Grid AI Console](https://github.com/off-grid-ai/OGAC): run your company's AI on servers you own.** Every model sits behind one gateway, you set the rules once, and anyone on your team can build apps in plain language.
 - **[Off Grid AI Skills](https://github.com/off-grid-ai/skills): make your coding agent ship like a senior team.** 49 free skills for Claude Code, Codex, Cursor and 60+ other agents.
-- **Teams: give everyone the intelligence of the whole team.** Each person gets a private AI on the phone and computer they already have, their work stays on their own device, and your rules apply to all of it. [Talk to us](mailto:support@getoffgridai.co?subject=Off%20Grid%20AI%20for%20teams)
+- **Teams: bigger open models for your whole team, on one private key.** Everyone gets the newest open models for their work, and your prompts are never stored or trained on. [See Boost for teams](https://getoffgridai.co/boost/?utm_source=github&utm_medium=org-readme)
 
 ## Join us
 
