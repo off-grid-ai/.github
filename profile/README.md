@@ -76,7 +76,7 @@ Pre-order now and get your key by January 2027. [Lock in launch pricing](https:/
 
 ## For teams
 
-- **[Off Grid AI Console](https://github.com/off-grid-ai/OGAC): describe your busywork and it's built and running by tomorrow.** We build your first five automations in 14 days at no cost, with private AI that keeps nothing. Or install it yourself, free for up to 25 people.
+- **[OGAC](https://github.com/off-grid-ai/OGAC): describe your busywork and it's built and running by tomorrow.** We build your first five automations in 14 days at no cost, with private AI that keeps nothing. Or install it yourself, free for up to 25 people.
 - **[Off Grid AI Skills](https://github.com/off-grid-ai/skills): make your coding agent ship like a senior team.** 49 free skills for Claude Code, Codex, Cursor and 60+ other agents.
 - **Teams: a private AI assistant for your whole company.** It runs on your own servers, and your rules on sensitive data apply to every message. [Request access](https://boost.getoffgridai.co/work/chat?utm_source=github&utm_medium=org-readme)
 
