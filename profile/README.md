@@ -47,7 +47,7 @@ Most people pay a separate monthly bill for each AI job. Off Grid AI does them a
 - **Give your other apps free AI.** Desktop runs an OpenAI-compatible API on your machine with chat, vision, embeddings, transcription, speech and images, so your scripts and tools stop paying per token.
 - **Use the models you already run.** Connect to your Ollama or LM Studio server over your network.
 
-[iPhone](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) · [Android](https://play.google.com/store/apps/details?id=ai.offgridmobile) · [Mac, Windows and Linux](https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme) · Source: [OGAM](https://github.com/off-grid-ai/OGAM), [OGAD](https://github.com/off-grid-ai/OGAD)
+[iPhone](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) · [Android](https://play.google.com/store/apps/details?id=ai.offgridmobile) · [Mac, Windows and Linux](https://getoffgridai.co/download/?utm_source=github&utm_medium=org-readme) · Source: [OGAM](https://github.com/off-grid-ai/OGAM), [OGAD](https://github.com/off-grid-ai/OGAD), [OGAI-E](https://github.com/off-grid-ai/ogai-e)
 
 ## Pro: it works for you
 
@@ -65,6 +65,16 @@ One payment, one key, up to five devices.
 - **Make short films.** One sentence becomes a storyboard of shots with a saved character, narration and captions.
 
 [See everything in Pro](https://getoffgridai.co/pro/?utm_source=github&utm_medium=org-readme)
+
+## OGAI-E: put AI in your own app
+
+**Your app gets private AI on every device your users own, with no cloud bill.** [OGAI-E](https://github.com/off-grid-ai/ogai-e) is the engine we built for Off Grid AI, and it's MIT, so it's yours too.
+
+- **One call does it all.** Chat, vision, search, voice, speech, pictures and video on Mac, Windows, Linux, iPhone and Android.
+- **It's fast on the device they have.** It finds the best chip, from a big NVIDIA card to a phone's NPU. See the [benchmarks](https://github.com/off-grid-ai/ogai-e/blob/main/benchmarks/README.md).
+- **You can start in one command.** Run `npx ogai-e`, and any OpenAI app works with a new base URL.
+
+Got an old Android phone in a drawer? [qwen4-phone](https://github.com/off-grid-ai/qwen4-phone) turns it into your own private AI server.
 
 ## Boost: open models for your apps, one flat price
 
