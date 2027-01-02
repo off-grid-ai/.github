@@ -76,13 +76,13 @@ One payment, one key, up to five devices.
 
 Got an old Android phone in a drawer? [qwen4-phone](https://github.com/off-grid-ai/qwen4-phone) turns it into your own private AI server.
 
-## Boost: open models for your apps, one flat price
+## Off Grid AI Boost: open models for your apps, one flat price
 
 - **No more surprise bills.** One flat monthly or yearly price, with no per-token billing.
 - **Every model on one key.** The newest open models, like Qwen and DeepSeek, across text, vision, speech, voice, embeddings, images and video.
 - **Your prompts stay yours.** They're never stored or trained on.
 
-Pre-order now and get your key by January 2027. [Lock in launch pricing](https://getoffgridai.co/boost/?utm_source=github&utm_medium=org-readme)
+It's live: your key is ready right after you pay. Plans start at $4.99 a month, up to 55% off, and your price is locked in for as long as you stay. [See the plans](https://getoffgridai.co/boost/?utm_source=github&utm_medium=org-readme)
 
 ## For teams
 
